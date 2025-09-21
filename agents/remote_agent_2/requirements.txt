@@ -1,0 +1,12 @@
+google-adk>=1.12.0
+# A2A Protocol SDK (REQUIRED for A2A functionality)
+a2a-sdk>=0.3.6
+litellm>=1.40.14
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+httpx>=0.25.0
+asyncio-mqtt>=0.13.0
+pydantic-settings>=2.0.0
+
